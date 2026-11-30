@@ -207,6 +207,7 @@
   "/job/Bengaluru/GN-I-E--Life-Science-SAP-Analyst_R00344938",
   "/job/Bengaluru/IT-Internal-Audit-Senior-Analyst_R00284934",
   "/job/Bengaluru/Int-Controls---Compliance-Analyst_AIOC-S01586026-1",
+  "/job/Bengaluru/Internal-Audit-Analyst_R00373723",
   "/job/Bengaluru/Internal-Audit-Specialist_R00354494",
   "/job/Bengaluru/Internal-Audit-Specialist_R00354504",
   "/job/Bengaluru/Product-Counsel-Data-Strategy-Legal_R00364646",
@@ -228,6 +229,7 @@
   "/job/Budapest-Millennium-Gardens/Talent-Pool---buda-Job-Fair---Electrical-engineer-intern_R00364910",
   "/job/Buenos-Aires/Analytics-and-Modeling-Manager_R00357647",
   "/job/Buenos-Aires/Analytics-and-Modeling_R00356794",
+  "/job/Buenos-Aires/Internal-Audit-Specialist_R00369620",
   "/job/Buenos-Aires/Sales-Excellence-CoE-Application-Architecture-Senior-Analyst_R00366366",
   "/job/Cheltenham/AI---ML-Engineer--Cybersecurity-_R00360909",
   "/job/Chennai/Int-Controls---Compliance-Associate_AIOC-S01668053-1",
@@ -276,6 +278,7 @@
   "/job/Mexico-City/Cloud-Contact-Center--Google--Consultant-Manager---Mexico_R00352084",
   "/job/Mexico-City/Cloud-Contact-Center--NICE-CXOne--Consultant-Manager---Mexico_R00352086",
   "/job/Mexico-City/Intern-S-C---Capital-Markets_14771294",
+  "/job/Midrand/Performance-Strategy-Associate_R00369012",
   "/job/Milano-Via-Gaetano-de-Castillia-23/Intellera---Candidatura-Assessment-Day_R00333132",
   "/job/Milano/ACIN---Booking-Events---Intern_R00367758",
   "/job/Milano/Accenture-Customer-Innovation-Network---Innovation-Intern_R00279814",
@@ -312,6 +315,7 @@
   "/job/Taguig/Management-Consulting--Master-s-Graduate-Consulting-Program-_R00349345",
   "/job/Taguig/Utilities-Asset-Management-Consultant_R00351960",
   "/job/Taguig/Utilities-CIS-Functional-Consultant_R00351963",
+  "/job/Toronto-40-King-St-W-Corp/Accenture-Strategy-Consultant-Development-Program---Summer-Consultant--MBA-Intern----Canada---NAELFY27_R00353362",
   "/job/Toronto-40-King-St-W-Corp/Partners-in-Performance---Performance-Strategy-Senior-Associate---Current-MBA-Students---Canada---NAELFY27_R00361132",
   "/job/Verona/Analista-Junior-Tecnico-Funzionale---Ambito-Financial-Services_R00278795",
   "/job/Warsaw/Agentic-AI-Process-Transformation-Consultant--She-He-They----ICH-Europe_R00292155",
@@ -1465,7 +1469,8 @@
   "10607897",
   "10609992",
   "10612193",
-  "10614085"
+  "10614085",
+  "10616206"
  ],
  "Amgen": [
   "/job/Algeria---Algiers/CW---Senior-Finance-Manager_R-225698",
@@ -5744,7 +5749,8 @@
   "5309824007",
   "5309846007",
   "5309873007",
-  "5310639007"
+  "5310639007",
+  "5311317007"
  ],
  "Anthropic": [
   "4017331008",
@@ -14850,6 +14856,8 @@
   "8386684",
   "8391880",
   "8392302",
+  "8392326",
+  "8392327",
   "8392838",
   "8392878",
   "8392916",
@@ -14888,6 +14896,7 @@
   "8403466",
   "8404184",
   "8404438",
+  "8404671",
   "8404716",
   "8404717",
   "8405066",
@@ -14910,6 +14919,7 @@
   "8414193",
   "8414208",
   "8414218",
+  "8414617",
   "8415399",
   "8416549",
   "8416739",
@@ -22746,6 +22756,7 @@
   "8394504",
   "8394531",
   "8394537",
+  "8394541",
   "8400148"
  ],
  "HP": [
@@ -48465,6 +48476,8 @@
   "8945983002",
   "8945991002",
   "8945995002",
+  "8946031002",
+  "8946036002",
   "8946193002",
   "8946415002",
   "8946482002",
@@ -54615,6 +54628,7 @@
    "/job/Assago-Via-del-Mulino-11a/Talent-Transformation-Analyst---Intern_R00356463": "2026-10-02",
    "/job/Assago/Banking-and-Financial-Regulation-Intern_R00279783": "2026-10-02",
    "/job/Athens-Arcadias/Global-S-C-Networks-Internship-Program---Athens_R00284676": "2026-10-02",
+   "/job/Belen/Software-Engineer-Intern_R00369515": "2026-11-30",
    "/job/Bratislava/Workplace-Support-Intern--part-time-for-students-_R00351141-1": "2026-10-31",
    "/job/Brussels/Internship---Management-Consulting-Intern--Song-Services---As-of-February-2027_R00357681": "2026-10-02",
    "/job/Budapest-Millennium-Gardens/Construction---Infrastructure-Engineering-Intern_R00310637": "2026-10-14",
