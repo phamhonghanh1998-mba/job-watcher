@@ -16942,7 +16942,9 @@
   "8464961",
   "8470451",
   "8474238",
-  "8477722"
+  "8477646",
+  "8477722",
+  "8480111"
  ],
  "CrowdStrike": [
   "/job/Australia---Melbourne/Falcon-Complete-Graduate-Program_R14438",
@@ -21322,6 +21324,7 @@
   "/job/Washington---Seattle-Campus/Principal-Software-Development-Engineer---Business-to-Agent_R-106238-2",
   "/job/Washington---Seattle-Campus/Principal-Software-Development-Engineer--ML-Powered-Flight-Search_R-110299-1",
   "/job/Washington---Seattle-Campus/Product-Designer-III---Comms-Hub_R-109936-1",
+  "/job/Washington---Seattle-Campus/Product-Manager-III--AI-Builder-Experiences_R-111921",
   "/job/Washington---Seattle-Campus/Product-Manager-III--Intent-Understanding---Refinement_R-109700-1",
   "/job/Washington---Seattle-Campus/Product-Manager-III--Recommendations-Platform_R-109571-1",
   "/job/Washington---Seattle-Campus/Product-Manager-III_R-110961-1",
@@ -21356,6 +21359,7 @@
   "/job/Washington---Seattle-Campus/Senior-Product-Designer---AI-Experiences_R-110593-1",
   "/job/Washington---Seattle-Campus/Senior-Product-Designer---Strategic-Partnerships---Affiliates--SPA-_R-109933-1",
   "/job/Washington---Seattle-Campus/Senior-Product-Designer--Ads-Team---Measurement---Insights--Data-Visualization---Information-Design-_R-110517",
+  "/job/Washington---Seattle-Campus/Senior-Product-Manager--AI-Builder-Experiences_R-111923-1",
   "/job/Washington---Seattle-Campus/Senior-Product-Manager--Advertising-Measurement_R-111489",
   "/job/Washington---Seattle-Campus/Senior-Product-Manager--Air-Shopping-Platform_R-109044-1",
   "/job/Washington---Seattle-Campus/Senior-Product-Manager--Customer-Data-Platform--Identity---User-Keychain_R-109599",
@@ -47287,6 +47291,7 @@
   "b323bb6e-011a-4a5b-9c02-08252518ed86",
   "b33aa9ae-b4a1-4539-b47b-60517ff9f3d0",
   "b3418869-2cbf-4bb0-9286-e25852dc1506",
+  "b3d23599-8cd2-48b4-8607-ada1648010fb",
   "b3fab313-f31f-44b6-8c32-222084f93259",
   "b421f848-3529-4123-b833-5566c0aa9017",
   "b470bf43-46b4-4a31-a164-7181e7372d29",
@@ -52432,6 +52437,7 @@
   "8970100002",
   "8970111002",
   "8970119002",
+  "8970537002",
   "8970652002",
   "8970666002",
   "8970677002",
@@ -52844,7 +52850,8 @@
   "8983901002",
   "8984095002",
   "8984300002",
-  "8984309002"
+  "8984309002",
+  "8984555002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -53907,6 +53914,7 @@
   "8239871",
   "8240148",
   "8240322",
+  "8240576",
   "8241260",
   "8241288",
   "8241292",
@@ -56428,7 +56436,10 @@
   "8469295",
   "8469581",
   "8470840",
-  "8470849"
+  "8470849",
+  "8476922",
+  "8476924",
+  "8476926"
  ],
  "US Bank": [
   "4945093007"
