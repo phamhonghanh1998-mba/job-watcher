@@ -6287,6 +6287,7 @@
   "5323239007",
   "5323334007",
   "5323447007",
+  "5323469007",
   "5323472007",
   "5323475007",
   "5323476007",
@@ -16220,6 +16221,7 @@
   "8413294",
   "8413959",
   "8413992",
+  "8414004",
   "8414193",
   "8414208",
   "8414218",
@@ -16292,6 +16294,7 @@
   "8462205",
   "8462429",
   "8462535",
+  "8463701",
   "8465758",
   "8466331",
   "8466366",
@@ -36069,6 +36072,7 @@
   "5fe2b80d-9d59-42bb-90e6-9a0b78d7d403",
   "60deb376-51b5-46c6-9e17-55377a5ef34e",
   "63785f62-07ac-4dc5-8f68-57779dddb1f3",
+  "63abf041-c7ba-4bd6-840c-1a4ac7925dee",
   "656b4b2e-5670-411c-9091-f355983a92a0",
   "6628bead-dec0-4ed2-8aef-5a036815d2a0",
   "6754c9cc-89c2-4d7f-b966-66de6e8cac4b",
@@ -44518,6 +44522,7 @@
   "/job/Ireland---Dublin/XMLNAME--CEMS-Students--Commercial-Graduate-Rotation-Program---Sales-Path_JR364583-1",
   "/job/Israel---Tel-Aviv/Forward-Deployed-Engineer_JR350080",
   "/job/Israel---Tel-Aviv/Lead-AI-Automation-Developer_JR353563",
+  "/job/Israel---Tel-Aviv/Offensive-Security--Red-Team_JR363149",
   "/job/Israel---Tel-Aviv/Program-Architect_JR351944",
   "/job/Israel---Tel-Aviv/Senior-Offensive-AI-Security-Researcher_JR356679",
   "/job/Israel---Tel-Aviv/Senior-Software-Engineer---Enterprise-Knowledge_JR370117-1",
@@ -52858,7 +52863,9 @@
   "8984095002",
   "8984300002",
   "8984309002",
-  "8984555002"
+  "8984555002",
+  "8984557002",
+  "8984559002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -57978,7 +57985,8 @@
   "8472088",
   "8472099",
   "8472128",
-  "8472166"
+  "8472166",
+  "8474462"
  ],
  "Workday": [
   "/job/Canada-QC-Montreal/Sales-Development-Representative--Reprsentant-ou-reprsentante-du-dveloppement-des-ventes-_JR-0110950",
