@@ -890,6 +890,8 @@
   "8229177003",
   "8231488003",
   "8231491003",
+  "8232056003",
+  "8232058003",
   "8233107003",
   "8233602003",
   "8234567003",
@@ -1387,11 +1389,14 @@
   "8485188",
   "8485832",
   "8485894",
+  "8485956",
   "8486645",
   "8491842",
+  "8493919",
   "8495251",
   "8496231",
-  "8496968"
+  "8496968",
+  "8498206"
  ],
  "Airtable": [
   "7909563002",
@@ -1584,6 +1589,7 @@
   "10587855",
   "10587999",
   "10588969",
+  "10589099",
   "10590290",
   "10590368",
   "10590600",
@@ -3534,6 +3540,7 @@
   "5219834007",
   "5219857007",
   "5219858007",
+  "5219892007",
   "5219954007",
   "5220062007",
   "5220095007",
@@ -6527,6 +6534,8 @@
   "5329022007",
   "5329029007",
   "5329067007",
+  "5329214007",
+  "5329239007",
   "5329256007",
   "5329257007",
   "5329263007",
@@ -6543,7 +6552,10 @@
   "5329466007",
   "5329475007",
   "5329545007",
-  "5329690007"
+  "5329690007",
+  "5329850007",
+  "5329876007",
+  "5329898007"
  ],
  "Anthropic": [
   "4017331008",
@@ -7798,7 +7810,9 @@
   "5512232008",
   "5512234008",
   "5512426008",
-  "5513054008"
+  "5513054008",
+  "5513212008",
+  "5513387008"
  ],
  "Applied Materials": [
   "00eaa332-f855-4963-886c-909ac78bce6d",
@@ -10094,7 +10108,8 @@
   "8486389",
   "8486395",
   "8486448",
-  "8488637"
+  "8488637",
+  "8498391"
  ],
  "Brex": [
   "7704415002",
@@ -14269,6 +14284,7 @@
   "/job/McLean-VA/Product-Management--GenAI-Platforms_R1004353-1",
   "/job/McLean-VA/Product-Manager---Card-Team_R1001787-1",
   "/job/McLean-VA/Product-Manager---Consumer-Intelligence--Corporate-Strategy-_R1006215-2",
+  "/job/McLean-VA/Product-Manager---Upmarket_R1007854",
   "/job/McLean-VA/Product-Manager_R246557-1",
   "/job/McLean-VA/Project-Manager---Core-Card_R1004211-1",
   "/job/McLean-VA/Relationship-Manager_R1004684-2",
@@ -14476,6 +14492,7 @@
   "/job/McLean-VA/Senior-Manager--Senior-Counsel---Financial-Crimes_R1007128-1",
   "/job/McLean-VA/Senior-Manager--Senior-Counsel--Servicing-Innovation_R1004435-1",
   "/job/McLean-VA/Senior-Manager--Talent-Acquisition-Governance---Well-Managed-Operations_R1004529-2",
+  "/job/McLean-VA/Senior-Manager--Technical-Product-Management---Connectivity-Modernization-and-Observability_R1007905-1",
   "/job/McLean-VA/Senior-Manager--Technical-Program-Manager_R1005929-2",
   "/job/McLean-VA/Senior-Manager--Vertical-Risk-Manager--DaaS--Decisioning-as-a-Service-_R1003158-1",
   "/job/McLean-VA/Senior-Manager--Well-Managed--QA---Program-Execution_R1002602-1",
@@ -14552,6 +14569,7 @@
   "/job/McLean-VA/Sr-Manager--Compensation-Strategy---Analytics_R999558-1",
   "/job/McLean-VA/Sr-Manager--Full-stack-Engineer---Intelligent-Foundations-and-Experiences--IFX-_R1004791",
   "/job/McLean-VA/Sr-Manager--Full-stack-Engineer--PL-_R1007030-1",
+  "/job/McLean-VA/Sr-Manager--HR-Business-Partner---Finance_R1000518-1",
   "/job/McLean-VA/Sr-Manager--Process-Manager--GPN_R1002149-2",
   "/job/McLean-VA/Sr-Manager--Product-Management---Enterprise-Data-Storage-and-Consumption_R1007278-1",
   "/job/McLean-VA/Sr-Manager--Product-Management---Finance_R1007242-1",
@@ -14611,6 +14629,7 @@
   "/job/New-York-NY/Applied-Researcher-4_R1002587-1",
   "/job/New-York-NY/Associate-Project-Manager--Luxury-Travel-Operations_R1002739-1",
   "/job/New-York-NY/Audit-Manager--Commercial-Bank--Hybrid-_R1004313-1",
+  "/job/New-York-NY/Business-Development-Manager--Luxury-Travel--Hotel-Partnerships-_R1007580-1",
   "/job/New-York-NY/Business-Director---AI-ML-Product-Strategy---Operations_R1004640-2",
   "/job/New-York-NY/Business-Manager---AIML-Product-Strategy_R1000634-1",
   "/job/New-York-NY/Business-Manager---Consumer-Travel_R247426-2",
@@ -14708,6 +14727,7 @@
   "/job/New-York-NY/Manager--Product-Management---Account-Opening-Decisioning_R1003755-1",
   "/job/New-York-NY/Manager--Product-Management---Accounts-Data-Product_R246390-1",
   "/job/New-York-NY/Manager--Product-Management---CreditWise_R1000715",
+  "/job/New-York-NY/Manager--Product-Management---CreditWise_R1007891",
   "/job/New-York-NY/Manager--Product-Management---Customer-Identity---Core_R248564-1",
   "/job/New-York-NY/Manager--Product-Management--Bedrock-Payments-Team_R999632-1",
   "/job/New-York-NY/Manager--Product-Management--Real-Time-Streaming_R249212-1",
@@ -14837,6 +14857,7 @@
   "/job/Plano-TX/Compliance-Tester-II_R1002926",
   "/job/Plano-TX/Data-Engineer-3_R1003347-1",
   "/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1003878-1",
+  "/job/Plano-TX/Data-Engineer-4--Auto-Data-Platforms_R1005583-1",
   "/job/Plano-TX/Data-Engineer-4--Cloud-Operations-Resilience-Engineering---MEG-_R1004620-1",
   "/job/Plano-TX/Data-Engineer-4--Real-time-Data-Platform_R1003879-1",
   "/job/Plano-TX/Data-Engineer-4--Real-time-Data-Platform_R1005590-2",
@@ -14849,6 +14870,9 @@
   "/job/Plano-TX/Director--Technical-Program-Management---Global-Payment-Network_R1006491-1",
   "/job/Plano-TX/Director--Technical-Program-Management_R1001657-1",
   "/job/Plano-TX/Full-Stack-Engineer-3_R1003250-1",
+  "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001444-1",
+  "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1",
+  "/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy_R1001437",
   "/job/Plano-TX/Full-Stack-Engineer-4--Go---Angular---Cloud-Operations-Resilience-Engineering-_R1005054-1",
   "/job/Plano-TX/Full-Stack-Engineer-4--Java--JavaScript--SQL--Docker-_R1004925-1",
   "/job/Plano-TX/Full-Stack-Engineer-4--Java--Kafka--AWS-_R1003137",
@@ -14868,6 +14892,7 @@
   "/job/Plano-TX/Full-Stack-Engineer-5_R1007109-1",
   "/job/Plano-TX/Full-stack-Engineer-4---CORE-Technology--Python--DynamoDB-_R1006397-1",
   "/job/Plano-TX/Full-stack-Engineer-4--Distributed-data---AWS---Cloud-Operations-Resilience-Engineering-_R1002200-2",
+  "/job/Plano-TX/Full-stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1002193-1",
   "/job/Plano-TX/Full-stack-Engineer-4--Go---Kubernetes---Cloud-Operations-Resilience-Engineering-_R1002300-1",
   "/job/Plano-TX/Full-stack-Engineer-4--Java---Go-_R1005413-1",
   "/job/Plano-TX/Full-stack-Engineer-4--Java--Golang--AWS-_R1004485-1",
@@ -16747,12 +16772,14 @@
   "8487096",
   "8487231",
   "8487837",
+  "8487897",
   "8489170",
   "8491073",
   "8493747",
   "8495232",
   "8495498",
-  "8496263"
+  "8496263",
+  "8497989"
  ],
  "Coca-Cola": [
   "/job/Argentina---Buenos-Aires/CPS-AR-Management-system-analyst_R-147863-1",
@@ -19487,6 +19514,7 @@
   "8979819002",
   "8979820002",
   "8979821002",
+  "8979890002",
   "8979905002",
   "8979921002",
   "8979992002",
@@ -19503,7 +19531,11 @@
   "8987604002",
   "8988323002",
   "8988324002",
-  "8988327002"
+  "8988327002",
+  "8989061002",
+  "8990273002",
+  "8990280002",
+  "8990283002"
  ],
  "Datadog": [
   "1497543",
@@ -20269,8 +20301,11 @@
   "8485455",
   "8485523",
   "8487425",
+  "8487508",
   "8487835",
-  "8491010"
+  "8491010",
+  "8494463",
+  "8497765"
  ],
  "Discord": [
   "8214127002",
@@ -21229,9 +21264,17 @@
   "8494738",
   "8495562",
   "8495775",
+  "8496930",
+  "8496942",
+  "8496954",
   "8497491",
   "8497573",
-  "8497589"
+  "8497577",
+  "8497589",
+  "8497884",
+  "8497896",
+  "8498038",
+  "8498369"
  ],
  "Dropbox": [
   "6330333",
@@ -21397,13 +21440,16 @@
   "8443111",
   "8457829",
   "8457830",
+  "8465427",
+  "8465428",
   "8469714",
   "8469718",
   "8469722",
   "8469726",
   "8469729",
   "8469734",
-  "8471857"
+  "8471857",
+  "8487913"
  ],
  "Duolingo": [
   "8318257002",
@@ -22285,6 +22331,7 @@
   "6280488004",
   "6281209004",
   "6281313004",
+  "6281440004",
   "6281612004",
   "6282422004",
   "6282461004",
@@ -22301,7 +22348,8 @@
   "6290543004",
   "6290596004",
   "6291419004",
-  "6291572004"
+  "6291572004",
+  "6293029004"
  ],
  "GE Aerospace": [
   "/job/Arkansas-City/Human-Resources-Business-Partner_R5042498-1",
@@ -26920,7 +26968,8 @@
   "8985681002",
   "8985701002",
   "8985801002",
-  "8986952002"
+  "8986952002",
+  "8989760002"
  ],
  "Mastercard": [
   "/job/1-Toronto-Street/Manager--Legal-Compliance_R-295607",
@@ -32102,6 +32151,7 @@
   "8312165",
   "8312685",
   "8313374",
+  "8313416",
   "8313598",
   "8314019",
   "8314053",
@@ -32371,6 +32421,7 @@
   "8468178",
   "8468225",
   "8468298",
+  "8468301",
   "8468330",
   "8468728",
   "8469122",
@@ -32380,6 +32431,7 @@
   "8473189",
   "8473572",
   "8473744",
+  "8474102",
   "8474780",
   "8476006",
   "8476133",
@@ -34961,6 +35013,7 @@
   "2c5a7784-5f89-44f8-bea1-8db56f585fad",
   "2c646ef9-6f93-4124-9d51-964d2c5aa783",
   "2c6a5737-aef9-4fe3-802c-295a4097e007",
+  "2c97f0c7-203f-44da-a9ea-875e9a755a82",
   "2c992fb3-0501-46fc-af5b-76660b4acfeb",
   "2c9d0566-69b1-435e-bd8f-4eefc04dd076",
   "2cba0d45-7a4f-4f38-ac73-3f8633bf0349",
@@ -36367,6 +36420,7 @@
   "3e53ec44-d8f3-4b0b-b77f-c481e9cd06fd",
   "3e59369e-1392-42f2-8d03-86648e87e963",
   "3f662628-2877-42fb-8866-a2b709de17ca",
+  "3fad64c5-8560-483b-a73e-c34dec2fda7b",
   "4056c8f6-0e6a-43f7-b387-4a97bd3dbb19",
   "40840cef-bbd7-4557-bb21-cbdcf4be616e",
   "40d0499b-e2ec-42cc-8a19-c454ed510195",
@@ -36573,6 +36627,7 @@
   "bf3792b7-f485-47a3-ad8c-97c2d793207b",
   "bf718bd3-b2ef-451e-8033-cb4d2d9c094b",
   "c0b60d64-1244-4270-9d55-14115c97c24b",
+  "c1849644-0d00-4bd2-ac68-1d9f16de098e",
   "c288bb43-3c63-4557-bd96-600ef0d1b7a6",
   "c2d11af1-5b84-4be0-92ac-36113fb8f2b5",
   "c34b424e-caf2-455a-b104-ae1096ccca29",
@@ -36909,10 +36964,13 @@
   "8438788",
   "8438817",
   "8438820",
+  "8438955",
   "8463646",
   "8464641",
   "8474085",
-  "8474131"
+  "8474131",
+  "8485049",
+  "8494933"
  ],
  "Perplexity": [
   "0113c03a-69d0-489d-bd11-451d11a9f64b",
@@ -37391,6 +37449,7 @@
   "/job/Warszawa/Marketing-Intern--all-genders-_592892"
  ],
  "Pinterest": [
+  "5132899",
   "5412514",
   "5459622",
   "5691478",
@@ -40121,6 +40180,7 @@
   "8477859",
   "8477885",
   "8480126",
+  "8484996",
   "8485381",
   "8485552",
   "8485656",
@@ -43572,7 +43632,8 @@
   "8487237",
   "8487714",
   "8487952",
-  "8495460"
+  "8495460",
+  "8498140"
  ],
  "Remitly": [
   "/job/Abu-Dhabi-United-Arab-Emirates/Lead-Auditor--UAE_R_106785",
@@ -44026,7 +44087,8 @@
   "8477890",
   "8477909",
   "8486131",
-  "8488643"
+  "8488643",
+  "8496628"
  ],
  "Roblox": [
   "7309267",
@@ -45544,6 +45606,7 @@
   "/job/Ireland---Dublin/Named-Account-Executive---Enterprise-Ireland_JR354198",
   "/job/Ireland---Dublin/Named-Account-Executive-8_JR365890",
   "/job/Ireland---Dublin/Partner-Technical-Architect---Agentforce_JR363917-1",
+  "/job/Ireland---Dublin/Payroll-Analyst---EMEA_JR371593",
   "/job/Ireland---Dublin/Pre-Sales-Lead-Technical-Architect--SMB_JR365975",
   "/job/Ireland---Dublin/Prime-Named-Account-Executive_JR364084",
   "/job/Ireland---Dublin/RVP-Data-Foundation---Eastern-Europe-and-Mediterranean_JR347749-1",
@@ -45743,9 +45806,11 @@
   "/job/Netherlands---Amsterdam/Enterprise-Account-Executive---Slack---Netherlands_JR362258",
   "/job/Netherlands---Amsterdam/Enterprise-Analytics-Account-Executive---Tableau---Amsterdam_JR341578",
   "/job/Netherlands---Amsterdam/Enterprise-Corporate-Sales--ECS--Account-Executive---Local-Government--Netherlands-_JR363868",
+  "/job/Netherlands---Amsterdam/Enterprise-Corporate-Sales--ECS--Account-Executive---Local-Government--Netherlands-_JR372895",
   "/job/Netherlands---Amsterdam/Named-Account-Executive_JR365009-1",
   "/job/Netherlands---Amsterdam/North-Enterprise-Account-Executive--Apromore---Amsterdam_JR363124",
   "/job/Netherlands---Amsterdam/Principal-AI-Architect_JR369344",
+  "/job/Netherlands---Amsterdam/Senior-Software-Engineer--Agentic-AI-and-Machine-Learning-_JR372975",
   "/job/Netherlands---Amsterdam/Service-Cloud---Enterprise-Account-Executive---Netherlands_JR351240",
   "/job/Netherlands---Amsterdam/VP--EMEA-Government-Affairs_JR372379",
   "/job/New-Jersey---New-York-City-Metro---Remote/Health---Life-Sciences-Program-Advisory-Director_JR361668",
@@ -45906,6 +45971,7 @@
   "/job/South-Africa---Johannesburg/Deployment-Strategist_JR350168",
   "/job/South-Africa---Johannesburg/Forward-Deployed-Engineer_JR365349",
   "/job/South-Africa---Johannesburg/RVP--Sales--Data-Foundation_JR366046",
+  "/job/South-Africa---Johannesburg/Technical-Architect_JR372185",
   "/job/South-Africa---Remote/Named-Account-Executive-Enterprise--Cape-Town-_JR360145",
   "/job/Spain---Barcelona/Agentforce-Service-Account-Executive_JR364586",
   "/job/Spain---Barcelona/Forward-Deployed-Engineer_JR350067",
@@ -46807,7 +46873,8 @@
   "8474444",
   "8476334",
   "8478587",
-  "8478589"
+  "8478589",
+  "8489312"
  ],
  "Scale AI": [
   "4282118005",
@@ -47823,7 +47890,9 @@
   "8484392",
   "8484556",
   "8485775",
-  "8496668"
+  "8485972",
+  "8496668",
+  "8498350"
  ],
  "Snap": [
   "/job/Abingdon---141-Park-Drive/Executive-Assistant---1-year-FTC_R0047053-1",
@@ -54139,6 +54208,8 @@
   "8987860002",
   "8987871002",
   "8987882002",
+  "8988314002",
+  "8988325002",
   "8988537002",
   "8988578002",
   "8988950002",
@@ -54243,7 +54314,10 @@
   "8990106002",
   "8990107002",
   "8990110002",
-  "8990111002"
+  "8990111002",
+  "8990529002",
+  "8990532002",
+  "8990541002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -55844,15 +55918,18 @@
   "8477185",
   "8477558",
   "8477562",
+  "8477960",
   "8477964",
   "8477968",
   "8484847",
   "8485422",
   "8485426",
+  "8486347",
   "8486680",
   "8486684",
   "8486948",
-  "8486956"
+  "8486956",
+  "8488861"
  ],
  "Stryker": [
   "/job/Alcobendas-Spain/HR-Transformation-Intern_R575042",
@@ -57546,6 +57623,7 @@
   "8485098",
   "8485113",
   "8485126",
+  "8485314",
   "8486239",
   "8486242",
   "8486426",
@@ -60574,6 +60652,7 @@
   "5316746007",
   "5316748007",
   "5318256007",
+  "5318468007",
   "5318978007",
   "5318982007",
   "5319126007",
@@ -60592,13 +60671,16 @@
   "5324882007",
   "5324884007",
   "5324892007",
+  "5325156007",
   "5326560007",
+  "5326927007",
   "5326929007",
   "5327070007",
   "5327223007",
   "5327396007",
   "5327400007",
   "5327644007",
+  "5327780007",
   "5327792007",
   "5328936007"
  ],
@@ -60748,6 +60830,7 @@
    "10587854": "2026-10-23",
    "10587855": "2026-10-23",
    "10588969": "2026-10-26",
+   "10589099": "2026-12-17",
    "10590290": "2026-10-27",
    "10590368": "2026-10-27",
    "10592766": "2026-10-29",
@@ -63077,6 +63160,7 @@
    "10587854": false,
    "10587855": false,
    "10588969": true,
+   "10589099": false,
    "10590290": false,
    "10590368": false,
    "10592766": false,
@@ -64132,6 +64216,7 @@
    "10587854": false,
    "10587855": false,
    "10588969": false,
+   "10589099": false,
    "10590290": false,
    "10590368": false,
    "10592766": false,
