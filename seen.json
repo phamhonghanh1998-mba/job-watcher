@@ -899,7 +899,8 @@
   "8233608003",
   "8234567003",
   "8234753003",
-  "8235893003"
+  "8235893003",
+  "8238129003"
  ],
  "Airbnb": [
   "6757302",
@@ -1401,6 +1402,7 @@
   "8495284",
   "8495429",
   "8495472",
+  "8495674",
   "8496231",
   "8496968",
   "8498206"
@@ -5877,6 +5879,7 @@
   "5301199007",
   "5301236007",
   "5301245007",
+  "5301292007",
   "5301312007",
   "5301395007",
   "5301814007",
@@ -6552,6 +6555,7 @@
   "5329083007",
   "5329092007",
   "5329100007",
+  "5329101007",
   "5329160007",
   "5329214007",
   "5329239007",
@@ -6574,6 +6578,7 @@
   "5329478007",
   "5329482007",
   "5329545007",
+  "5329593007",
   "5329651007",
   "5329690007",
   "5329850007",
@@ -6586,7 +6591,11 @@
   "5330268007",
   "5330322007",
   "5330360007",
-  "5330438007"
+  "5330438007",
+  "5330553007",
+  "5330555007",
+  "5330556007",
+  "5330591007"
  ],
  "Anthropic": [
   "4017331008",
@@ -7842,7 +7851,9 @@
   "5512234008",
   "5512426008",
   "5513054008",
+  "5513121008",
   "5513212008",
+  "5513317008",
   "5513387008",
   "5513899008",
   "5513924008"
@@ -9426,6 +9437,7 @@
   "5499406008",
   "5499639008",
   "5499748008",
+  "5503646008",
   "5503686008",
   "5504387008",
   "5505294008",
@@ -14634,6 +14646,7 @@
   "/job/McLean-VA/Sr-Manager--Product-Management---Finance_R1007242-1",
   "/job/McLean-VA/Sr-Manager--Product-Management---HR-Products---Data_R1003479-1",
   "/job/McLean-VA/Sr-Manager--Product-Management---HR-Products---Data_R1003921",
+  "/job/McLean-VA/Sr-Manager--Product-Management--Integration-Lead_R1000106",
   "/job/McLean-VA/Sr-Manager--Product-Management_R1003221-2",
   "/job/McLean-VA/Sr-Manager--Product-Manager--AI-Enablement--GPN_R1002871-2",
   "/job/McLean-VA/Sr-Manager--Product-Manager--Global-Payment-Network_R1004696-2",
@@ -14649,6 +14662,7 @@
   "/job/McLean-VA/Staff-AI-Engineer--Remote-Eligible-_R1006134-1",
   "/job/McLean-VA/Staff-AI-Engineer--Remote-Eligible-_R1006142-1",
   "/job/McLean-VA/Staff-Data-Engineer----Director--IC---Card-Tech-_R1005486-1",
+  "/job/McLean-VA/Staff-Engineer--Director-IC----Site-Reliability-Engineering_R1007873-1",
   "/job/McLean-VA/Staff-Engineer_R1002714-1",
   "/job/McLean-VA/Staff-Full-Stack-Engineer_R1001544-1",
   "/job/McLean-VA/Staff-Full-Stack-Engineer_R1001720-1",
@@ -15192,6 +15206,7 @@
   "/job/Richmond-VA/Product-Manager--Customer-Identity---Credential-Management---Digital-Enrollments_R1005443-1",
   "/job/Richmond-VA/Risk-Manager---Payment-Risk-Advisory---Business-Enablement--Hybrid-_R1002395-1",
   "/job/Richmond-VA/Risk-Manager---Quality-Control_R248623-1",
+  "/job/Richmond-VA/Risk-Manager--Card-Credit-Policy-Controls_R1007869-1",
   "/job/Richmond-VA/Risk-Manager--US-Card-_R249381-1",
   "/job/Richmond-VA/Senior-Associate--Accounting_R1000070-1",
   "/job/Richmond-VA/Senior-Associate--Accounting_R242959",
@@ -15984,6 +15999,7 @@
   "7474034",
   "7478874",
   "7479271",
+  "7493493",
   "7504487",
   "7515882",
   "7518699",
@@ -16842,9 +16858,11 @@
   "8495039",
   "8495232",
   "8495498",
+  "8495615",
   "8496263",
   "8496796",
-  "8497989"
+  "8497989",
+  "8499831"
  ],
  "Coca-Cola": [
   "/job/Argentina---Buenos-Aires/CPS-AR-Management-system-analyst_R-147863-1",
@@ -17498,8 +17516,10 @@
   "8477646",
   "8477722",
   "8480111",
+  "8485330",
   "8497265",
-  "8498908"
+  "8498908",
+  "8499597"
  ],
  "CrowdStrike": [
   "/job/Australia---Melbourne/Falcon-Complete-Graduate-Program_R14438",
@@ -21356,7 +21376,10 @@
   "8498507",
   "8498613",
   "8498625",
-  "8498637"
+  "8498637",
+  "8498974",
+  "8499099",
+  "8499229"
  ],
  "Dropbox": [
   "6330333",
@@ -21978,6 +22001,7 @@
   "/job/USA---New-York---New-York/Lead-Business-Development-Manager--Advertising_R-109263",
   "/job/USA---New-York---New-York/Senior-Art-Director--Illustration---Motion--Product---Expedia-Design_R-110820-1",
   "/job/Washington---Seattle-Campus/AI-Operations-Manager---AI-Builder_R-110411",
+  "/job/Washington---Seattle-Campus/Account-Segmentation---Resouce-Planning-Manager--Advertising_R-111994",
   "/job/Washington---Seattle-Campus/Application-Security-Engineering-III_R-112140-1",
   "/job/Washington---Seattle-Campus/Applied-Scientist-III---Customer-Lifetime-Value_R-112044-1",
   "/job/Washington---Seattle-Campus/Applied-Scientist-III_R-111292-1",
@@ -22073,6 +22097,7 @@
   "/job/Washington---Seattle-Campus/Senior-Full-Stack-Agentic-AI-Engineer---Layla-AI_R-110976-1",
   "/job/Washington---Seattle-Campus/Senior-Inventory-Fulfillment-Coordinator_R-109861",
   "/job/Washington---Seattle-Campus/Senior-Machine-Learning-Scientist--Agentic-AI---GenAI-Systems--Growth-Marketing-_R-107366",
+  "/job/Washington---Seattle-Campus/Senior-Manager---Planning---Product-Operations_R-112048",
   "/job/Washington---Seattle-Campus/Senior-Manager--Finance---Product-Finance_R-111369",
   "/job/Washington---Seattle-Campus/Senior-Manager--Finance_R-110597",
   "/job/Washington---Seattle-Campus/Senior-Manager--Machine-Learning-Science_R-112125-1",
@@ -22098,6 +22123,7 @@
   "/job/Washington---Seattle-Campus/Senior-Product-Marketing-Manager_R-111886-1",
   "/job/Washington---Seattle-Campus/Senior-Product-Strategy-Manager_R-111452",
   "/job/Washington---Seattle-Campus/Senior-Program-Manager--Product-Delivery_R-111733-1",
+  "/job/Washington---Seattle-Campus/Senior-Sales-Planning-Manager--Advertising_R-111992",
   "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---AI-Foundations_R-105310-1",
   "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer---ML-Platform_R-110741-1",
   "/job/Washington---Seattle-Campus/Senior-Software-Development-Engineer_R-107198-1",
@@ -25279,6 +25305,7 @@
   "8189240",
   "8189814",
   "8192093",
+  "8193619",
   "8193631",
   "8197807",
   "8203030",
@@ -27058,7 +27085,9 @@
   "8986952002",
   "8988738002",
   "8989165002",
-  "8989760002"
+  "8989741002",
+  "8989760002",
+  "8989764002"
  ],
  "Mastercard": [
   "/job/1-Toronto-Street/Manager--Legal-Compliance_R-295607",
@@ -32552,7 +32581,8 @@
   "8487846",
   "8488379",
   "8490743",
-  "8491171"
+  "8491171",
+  "8499562"
  ],
  "Morgan Stanley": [
   "/job/1-New-York-Plaza/Stock-Plan-Project-Operations--Manager--AVP-_PT-JR043977-1",
@@ -33884,6 +33914,7 @@
   "eed9cbca-72a2-49b3-b80f-0d6871de7492",
   "f14ce537-e859-4f1d-bcd5-d12cdfe9c05d",
   "f1585b12-8ae1-4807-85e0-800446c46ffc",
+  "f1c9385c-3be2-4f91-afdf-dadf302b5fe5",
   "f1f9e19d-cbf3-49eb-9824-d04adf2e3d75",
   "f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
   "f5f95c45-7a2b-4abd-9875-f64dfbc89342",
@@ -34729,8 +34760,10 @@
   "8488025",
   "8488167",
   "8488176",
+  "8494258",
   "8495217",
   "8496426",
+  "8497261",
   "8497263"
  ],
  "Oliver Wyman": [
@@ -35042,6 +35075,7 @@
   "1f99d5d3-4512-4247-aaba-3133a3dabf5a",
   "1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7",
   "1fcff8ac-eb85-47f9-9206-62937dcb1f3b",
+  "1feb4383-2671-43f1-8ab6-6b06e63104ef",
   "1fec5ecd-5b7b-45bc-bc8c-ac7184565551",
   "2006f284-96ff-42d9-bd40-8c71529b93ae",
   "201224fb-6d5f-4e3a-b183-25931d5c776d",
@@ -36262,6 +36296,7 @@
   "e25b1543-679a-4577-ad37-6205c529d759",
   "e25e56a3-88f0-4994-9ae7-3d6d85c1501b",
   "e2afdede-a222-4825-b2fc-fec439a7c893",
+  "e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
   "e36955a7-403d-41e4-b54e-37edc7039173",
   "e3f811af-474c-45dd-8563-ba9877e78046",
   "e42305bf-2266-4dff-82ad-42be7ddac495",
@@ -37097,6 +37132,7 @@
   "0113c03a-69d0-489d-bd11-451d11a9f64b",
   "0190699f-010b-44f2-8399-278899fef018",
   "01f7cf03-44dd-47a8-a9b9-bdd7050fcac0",
+  "0205dea3-f7dd-4f16-81a0-34538b8390c8",
   "03f8f956-1cb3-4945-81d1-73b7ff048d4e",
   "043d6a58-87a1-4e3c-bf47-4dc351b94cf4",
   "04d73be4-8a69-4e62-9b0d-e9b7968cf860",
@@ -37118,6 +37154,7 @@
   "182ab2ec-6fb1-409b-a2dc-63c7832b0a13",
   "18509f15-ab49-450d-8a01-4b280e464ad0",
   "190962f1-a955-4690-8025-6943dcbf063c",
+  "1946c126-3af8-4a5d-8bac-f13f398f0e66",
   "19d535e2-e0f5-42b6-a995-662d69772168",
   "19d8bcfd-e493-4b3a-b8fd-11a2a6502da2",
   "1a3df802-9238-4827-ab1f-12a9d1e4b81c",
@@ -37191,6 +37228,7 @@
   "70fb9ef4-fc5a-40a9-99c9-bb33bcaaa988",
   "71168628-1998-47d3-87a9-be7bc56a430d",
   "71abd198-5a69-4837-aa59-df8eeb9e02eb",
+  "72fffe1a-8425-451a-a630-8671eb2a4a3a",
   "739411fa-6580-4c8b-9960-035d5fa3c00e",
   "74a5eaeb-0a4b-412b-ac3a-ad73403b3fb7",
   "759fc651-210a-48d5-8a9c-7f7789e20ab1",
@@ -37263,6 +37301,7 @@
   "c20486f5-1e9c-436c-ba67-dc69842c221c",
   "c23c4d82-3c53-432b-8a00-2e400ccdf3ea",
   "c26fe76f-68a5-411e-85a2-5c5e8203abf4",
+  "c31bb807-030d-4e17-af7b-c9b03950a820",
   "c5dcc0db-7fdc-4e09-86c7-b6618400df16",
   "c6c857f3-c0db-4d93-aeed-638b9f9d4eb6",
   "c7d42b93-1bf9-42bb-a659-1bfdcb4e749c",
@@ -37295,6 +37334,7 @@
   "ec527647-fa98-4a40-bd7b-531daceab188",
   "ed4fb057-3f06-419a-8bb2-9c98f370d477",
   "ef269656-94ef-463a-ae0e-6102ca3a94dd",
+  "f047cb7c-f736-45fd-90fe-731ab61a8264",
   "f05bd47b-bed8-4f00-9d9c-026c72578e82",
   "f25e190e-0508-4707-b575-fcaed358dc13",
   "f32bb0d4-fb91-4fa6-8d7d-bd1a70ce2836",
@@ -40317,7 +40357,8 @@
   "8489738",
   "8492192",
   "8496526",
-  "8496676"
+  "8496676",
+  "8499826"
  ],
  "RTX": [
   "/job/AE-AZ-ABU-DHABI-ADGM-TOWER-3--Al-Maqam-Tower--GLOBAL-MARKET-SQ-TWR-3/Quality-Manager_01858264",
@@ -43382,6 +43423,7 @@
   "d8925f84-562f-470c-a5bd-4f6c20009361",
   "da40ed6e-1c32-4284-89f5-2ad0813b8d49",
   "dba53e68-4c96-449d-af4d-27dc475b814c",
+  "ddceca80-3bf8-42c0-84ca-39d5ad09f736",
   "deca582c-a1d0-4705-9975-60aed81ba89f",
   "df5e48f0-f7a0-4cf3-a85b-9d4bb070b0d7",
   "e0b64893-0459-4d84-ac4f-7b50966ef024",
@@ -43641,6 +43683,7 @@
   "8303798",
   "8304463",
   "8311209",
+  "8316020",
   "8316086",
   "8318010",
   "8318903",
@@ -43722,6 +43765,7 @@
   "8441025",
   "8441378",
   "8442276",
+  "8443418",
   "8444076",
   "8444116",
   "8444258",
@@ -44152,6 +44196,7 @@
   "8430135",
   "8430220",
   "8430292",
+  "8430344",
   "8430351",
   "8435003",
   "8435401",
@@ -44686,7 +44731,9 @@
   "8440674",
   "8440676",
   "8440678",
+  "8440680",
   "8440682",
+  "8440816",
   "8443420",
   "8443488",
   "8444252",
@@ -46182,6 +46229,7 @@
   "/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---HLS_JR340923",
   "/job/United-Arab-Emirates---Dubai/Enterprise-Account-Executive---UAE_JR369652",
   "/job/United-Arab-Emirates---Dubai/Forward-Deployed-Engineer_JR348987",
+  "/job/United-Arab-Emirates---Dubai/Lead-AI-Agent-Engineer---Forward-Deployed-Engineer--Arabic-Speaking_JR369990",
   "/job/United-Arab-Emirates---Dubai/Lead-AI-Forward-Deployed-Engineer-_JR349012",
   "/job/United-Arab-Emirates---Dubai/Lead-Forward-Deployed-Engineer_JR348988",
   "/job/United-Arab-Emirates---Dubai/Lead-Forward-Deployed-Engineer_JR348990",
@@ -46985,6 +47033,7 @@
   "8417333",
   "8417647",
   "8429141",
+  "8429945",
   "8430045",
   "8430056",
   "8430147",
@@ -47010,7 +47059,9 @@
   "8478589",
   "8486458",
   "8489312",
-  "8498750"
+  "8498750",
+  "8498772",
+  "8498830"
  ],
  "Scale AI": [
   "4282118005",
@@ -48986,6 +49037,7 @@
   "8044835003",
   "8046039003",
   "8046555003",
+  "8047470003",
   "8047505003",
   "8050188003",
   "8050201003",
@@ -54311,6 +54363,7 @@
   "8986225002",
   "8986227002",
   "8986245002",
+  "8986773002",
   "8986891002",
   "8986892002",
   "8986946002",
@@ -54358,6 +54411,9 @@
   "8988325002",
   "8988537002",
   "8988578002",
+  "8988592002",
+  "8988628002",
+  "8988641002",
   "8988950002",
   "8988971002",
   "8988985002",
@@ -54371,6 +54427,8 @@
   "8989101002",
   "8989102002",
   "8989110002",
+  "8989252002",
+  "8989367002",
   "8989369002",
   "8989473002",
   "8989479002",
@@ -54443,6 +54501,7 @@
   "8989991002",
   "8989992002",
   "8989993002",
+  "8990010002",
   "8990013002",
   "8990062002",
   "8990063002",
@@ -54470,7 +54529,11 @@
   "8990819002",
   "8990987002",
   "8991040002",
-  "8991488002"
+  "8991375002",
+  "8991488002",
+  "8991756002",
+  "8991835002",
+  "8991867002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -56071,6 +56134,7 @@
   "8476324",
   "8477185",
   "8477558",
+  "8477560",
   "8477562",
   "8477960",
   "8477964",
@@ -57783,6 +57847,7 @@
   "8485314",
   "8486239",
   "8486242",
+  "8486316",
   "8486426",
   "8486737",
   "8486745",
@@ -57839,6 +57904,7 @@
   "8498652",
   "8498653",
   "8498683",
+  "8498938",
   "8499119"
  ],
  "Twilio": [
@@ -58198,7 +58264,9 @@
   "8486142",
   "8486557",
   "8486559",
-  "8494645"
+  "8494645",
+  "8494787",
+  "8499302"
  ],
  "US Bank": [
   "4945093007"
