@@ -6653,7 +6653,11 @@
   "5331645007",
   "5331703007",
   "5331739007",
-  "5331743007"
+  "5331743007",
+  "5331777007",
+  "5331832007",
+  "5331849007",
+  "5331872007"
  ],
  "Anthropic": [
   "4017331008",
@@ -7926,9 +7930,11 @@
   "5514347008",
   "5514362008",
   "5514376008",
+  "5514560008",
   "5514565008",
   "5515203008",
-  "5515271008"
+  "5515271008",
+  "5515668008"
  ],
  "Applied Materials": [
   "00eaa332-f855-4963-886c-909ac78bce6d",
@@ -10223,6 +10229,7 @@
   "8457754",
   "8458040",
   "8458861",
+  "8460949",
   "8463090",
   "8463092",
   "8463102",
@@ -10890,6 +10897,7 @@
   "/job/Taiwan-Hsinchu-Puding-Road/Substrate-Engineer_R027366",
   "/job/USA-AL-Remote-Location/Technical-Consulting-Senior-Project-Manager_R026578",
   "/job/USA-AZ-Chandler-North-Juniper-Drive/ESD---CAD-Design-Engineer_R027157-1",
+  "/job/USA-Allentown-1110-American-Parkway-NE/Electronics-Lab-Technician-Manager_R028261",
   "/job/USA-Allentown-1110-American-Parkway-NE/PCB-HW-Design-Engineer_R027718",
   "/job/USA-Allentown-1110-American-Parkway-NE/PCB-HW-Design-Engineer_R028210",
   "/job/USA-CA---Hilltop-Bld-G/Head-of-Global-Payroll_R027617",
@@ -17002,7 +17010,10 @@
   "8496263",
   "8496796",
   "8497989",
-  "8499831"
+  "8499831",
+  "8499944",
+  "8502397",
+  "8502417"
  ],
  "Coca-Cola": [
   "/job/Argentina---Buenos-Aires/CPS-AR-Management-system-analyst_R-147863-1",
@@ -33830,6 +33841,7 @@
   "/job/Tampa-FL/Asset-Protection---Coordinator---International-Plaza_R-902946",
   "/job/Tampa-FL/Assistant-Manager---Beauty---International-Plaza_R-872898-1",
   "/job/Tampa-FL/Barista---Specialty-Coffee---International-Plaza_R-897784",
+  "/job/Tampa-FL/Beauty-Counter-Manager---Christian-Louboutin---International-Plaza_R-879869-1",
   "/job/Tampa-FL/Beauty-Counter-Manager---Dr-Barbara-Sturm---International-Plaza_R-876766",
   "/job/Tampa-FL/Beauty-Counter-Manager---La-Prairie---International-Plaza_R-878634",
   "/job/Tampa-FL/Beauty-Sales---Dior---International-Plaza_R-880637",
@@ -54880,7 +54892,14 @@
   "8993254002",
   "8993709002",
   "8994155002",
-  "8994156002"
+  "8994156002",
+  "8994225002",
+  "8994232002",
+  "8994254002",
+  "8994257002",
+  "8994267002",
+  "8994268002",
+  "8994295002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -62350,7 +62369,9 @@
    "8274790": "2026-10-29",
    "8350166": "2026-11-06",
    "8392302": "2026-11-24",
-   "8394342": "2026-11-18"
+   "8394342": "2026-11-18",
+   "8502397": "2026-12-19",
+   "8502417": "2026-12-19"
   },
   "Coca-Cola": {},
   "Coinbase": {
@@ -63994,7 +64015,9 @@
    "8274790": true,
    "8350166": false,
    "8392302": false,
-   "8394342": true
+   "8394342": true,
+   "8502397": false,
+   "8502417": false
   },
   "Coinbase": {
    "8168322": false,
@@ -65687,7 +65710,9 @@
    "8274790": false,
    "8350166": false,
    "8392302": true,
-   "8394342": false
+   "8394342": false,
+   "8502397": false,
+   "8502417": false
   },
   "Coinbase": {
    "8168322": false,
