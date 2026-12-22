@@ -6441,6 +6441,7 @@
   "5323229007",
   "5323239007",
   "5323334007",
+  "5323426007",
   "5323447007",
   "5323469007",
   "5323472007",
@@ -6709,11 +6710,19 @@
   "5333962007",
   "5333970007",
   "5333971007",
+  "5333982007",
   "5334019007",
   "5334086007",
   "5334165007",
   "5334166007",
-  "5334186007"
+  "5334186007",
+  "5334563007",
+  "5334658007",
+  "5334713007",
+  "5334735007",
+  "5334750007",
+  "5334800007",
+  "5334855007"
  ],
  "Anthropic": [
   "4017331008",
@@ -7681,6 +7690,7 @@
   "5471721008",
   "5471925008",
   "5471962008",
+  "5472099008",
   "5472201008",
   "5472677008",
   "5472952008",
@@ -8007,6 +8017,7 @@
   "5515838008",
   "5515849008",
   "5515865008",
+  "5516268008",
   "5517700008",
   "5517744008"
  ],
@@ -8298,6 +8309,7 @@
   "9be0a3c4-4489-4392-9ceb-ac85ff3db3d5",
   "9cfb2e93-8f7c-449e-8d21-61e22fff075a",
   "9ed264dc-6e49-4dba-b851-7c198b4f7916",
+  "9f4e3300-cf0f-461b-94c7-37f4b5fb4956",
   "9f926c5c-1a95-4099-b6c4-1c8351f60837",
   "a15be01c-60ac-478d-ad46-f82d35295bb2",
   "a2ddad24-2147-406f-81c9-a88f8acc77c2",
@@ -8376,6 +8388,7 @@
   "cd8fa403-b4b9-43c5-b241-dad43292f40a",
   "cdd49e98-30b1-4854-b86b-755b0cb60f28",
   "ce58d9fd-f22b-4336-80b5-ba1e8d764526",
+  "ceabb540-1f6d-45b2-b60d-2897a3e99ef2",
   "cfbd1096-4108-4b75-a12f-93913be62bf3",
   "d07fc782-4685-45c7-bed0-68f06a490cc1",
   "d27fad19-6b1e-404a-9619-9af714ecfbfa",
@@ -10349,7 +10362,8 @@
   "8506355",
   "8506365",
   "8507051",
-  "8508347"
+  "8508347",
+  "8508847"
  ],
  "Brex": [
   "7704415002",
@@ -15149,6 +15163,7 @@
   "/job/Nottingham--Eng/QA-Insight-Specialist_R1003902-1",
   "/job/Nottingham--Eng/Senior-Complaints-Insight-Specialist_R1003236-2",
   "/job/Nottingham--Eng/Senior-Digital-Product-Manager_R231301-2",
+  "/job/Nottingham--Eng/Senior-Payments-Lawyer---Manager_R1005644",
   "/job/Nottingham--Eng/Senior-Software-Development-Engineer---Services_R235338-1",
   "/job/Nottingham--Eng/Senior-Software-Development-Engineer_R1007884-1",
   "/job/Nottingham--Eng/Service-Transition-Consultant_R248010",
@@ -15240,6 +15255,7 @@
   "/job/Plano-TX/Manager--Data-Scientist--Deep-Learning-_R1006120-1",
   "/job/Plano-TX/Manager--Data-Scientist--Financial-Services--Pricing_R1004666-1",
   "/job/Plano-TX/Manager--Financial-Planning---Analysis---Capital-One-Auto_R1005763-1",
+  "/job/Plano-TX/Manager--Full-stack-Engineer_R1008069-1",
   "/job/Plano-TX/Manager--Process-Manager_R1004433-1",
   "/job/Plano-TX/Manager--Product-Management---Auto_R1001121-1",
   "/job/Plano-TX/Manager--Project-Management--Design-Operations_R1005859-1",
@@ -15646,6 +15662,7 @@
   "/job/Toronto-ON/Staff-Software-Engineer_R1003283",
   "/job/Toronto-ON/Staff-Software-Engineer_R1003517-1",
   "/job/Toronto-ON/Staff-Software-Engineer_R1003738-1",
+  "/job/Toronto-ON/Staff-Software-Engineer_R1007843",
   "/job/Toronto-ON/Staff-Software-Engineer_R249202-1",
   "/job/Washington-DC/Manager--Project-Manager---Market-Community-Engagement-Lead---Northeast_R1004208",
   "/job/Wheaton-MD/Market-Manager---Western-Maryland-Area_R1007636-1",
@@ -15906,7 +15923,8 @@
   "8993859002",
   "8994076002",
   "8996193002",
-  "8996382002"
+  "8996382002",
+  "8997410002"
  ],
  "Cisco": [
   "/job/Amsterdam-Netherlands/Test-Chip-Administrator_2024574",
@@ -17119,6 +17137,7 @@
   "8476086",
   "8476153",
   "8476762",
+  "8476821",
   "8476869",
   "8477140",
   "8477530",
@@ -17149,11 +17168,15 @@
   "8497397",
   "8497404",
   "8497560",
+  "8497756",
   "8497989",
   "8499831",
   "8499944",
+  "8502280",
   "8502397",
-  "8502417"
+  "8502417",
+  "8506859",
+  "8506881"
  ],
  "Coca-Cola": [
   "/job/Argentina---Buenos-Aires/CPS-AR-Management-system-analyst_R-147863-1",
@@ -17813,7 +17836,10 @@
   "8499597",
   "8501912",
   "8502459",
-  "8508296"
+  "8507335",
+  "8507347",
+  "8508296",
+  "8509053"
  ],
  "CrowdStrike": [
   "/job/Australia---Melbourne/Falcon-Complete-Graduate-Program_R14438",
@@ -19928,6 +19954,7 @@
   "8980584002",
   "8980913002",
   "8982504002",
+  "8982611002",
   "8982643002",
   "8984329002",
   "8984921002",
@@ -19942,7 +19969,10 @@
   "8990280002",
   "8990283002",
   "8992199002",
-  "8994844002"
+  "8994844002",
+  "8995208002",
+  "8996166002",
+  "8997347002"
  ],
  "Datadog": [
   "1497543",
@@ -20588,6 +20618,7 @@
   "8366583",
   "8368876",
   "8368886",
+  "8369424",
   "8372066",
   "8377133",
   "8377430",
@@ -20674,6 +20705,7 @@
   "8442250",
   "8442251",
   "8442831",
+  "8443104",
   "8443242",
   "8443249",
   "8443291",
@@ -20722,6 +20754,7 @@
   "8498418",
   "8498663",
   "8500618",
+  "8500889",
   "8500950",
   "8501791",
   "8505699",
@@ -21722,9 +21755,15 @@
   "8502251",
   "8502481",
   "8506709",
+  "8506755",
   "8506767",
   "8506801",
-  "8507473"
+  "8507237",
+  "8507322",
+  "8507473",
+  "8508861",
+  "8508936",
+  "8509384"
  ],
  "Dropbox": [
   "6330333",
@@ -25690,6 +25729,7 @@
   "8241804",
   "8241810",
   "8244949",
+  "8244953",
   "8244957",
   "8244969",
   "8244981",
@@ -25776,7 +25816,8 @@
   "8496092",
   "8499055",
   "8499059",
-  "8499063"
+  "8499063",
+  "8499067"
  ],
  "HP": [
   "6209842004",
@@ -27486,6 +27527,8 @@
   "8993363002",
   "8993375002",
   "8995065002",
+  "8995092002",
+  "8995120002",
   "8995168002",
   "8995187002",
   "8995229002",
@@ -27493,7 +27536,13 @@
   "8995335002",
   "8995376002",
   "8995392002",
-  "8996436002"
+  "8996436002",
+  "8996593002",
+  "8996620002",
+  "8996621002",
+  "8996624002",
+  "8996924002",
+  "8996937002"
  ],
  "Mastercard": [
   "/job/1-Toronto-Street/Manager--Legal-Compliance_R-295607",
@@ -35041,6 +35090,7 @@
   "8346357",
   "8347758",
   "8348116",
+  "8349638",
   "8349784",
   "8350336",
   "8351028",
@@ -35236,7 +35286,8 @@
   "8505853",
   "8505863",
   "8505865",
-  "8505874"
+  "8505874",
+  "8508640"
  ],
  "Oliver Wyman": [
   "/job/Amman---Keystone/Operations-Manager_R_369549-1",
@@ -35793,6 +35844,7 @@
   "4444d839-3f58-4369-a241-985acbbbf2f9",
   "445b8437-ce19-4344-8cd8-fafab39dda80",
   "44a25d94-eea2-45e0-945c-386a6f6753ec",
+  "44bea54b-dcf0-4176-85c6-29e739c711f3",
   "44d19f5f-a5da-4226-9d1a-0147604773eb",
   "4560b828-7624-414b-9670-6cc9bf0008ad",
   "45729308-98e6-4104-8899-2392a76ddb2f",
@@ -36694,6 +36746,7 @@
   "d1f21456-f0bf-48ad-bb8d-ae0020a10600",
   "d22b6934-3bdc-459f-b801-87195d79be8a",
   "d2389bb3-5c37-46cb-b171-855193b7f149",
+  "d283d659-3317-4e8a-9042-19ec4c9fe126",
   "d29b455a-9fee-4610-8e08-ce6a9ea8a37e",
   "d2aad13c-6ed0-4905-ae12-8ea2397b190c",
   "d2ab1c9b-5c0c-4b43-a7c3-c9301854c023",
@@ -38543,6 +38596,7 @@
   "039c0c35-7244-470c-9b49-5ecfcf150f40",
   "058c0896-18fb-47a5-8b34-2f1a78623312",
   "07cde72b-a127-48a8-b01a-570de5768340",
+  "09f6d74c-dc7c-4868-84c6-29fc24602767",
   "0d80a5be-8860-46ea-9e67-c4a2bb53b1bf",
   "0dc976f0-a12d-4843-b78c-7d0e14409537",
   "0e2be3c9-78c5-42d0-81c4-f2dd5cc49599",
@@ -38744,6 +38798,7 @@
   "e9a9aeab-be90-43f3-b898-63a846cb5777",
   "e9d2fe80-a6b2-4de1-b94e-4fbe023c8efc",
   "ea30ff3f-327b-4030-9283-3d4763a84820",
+  "ebdeb2e4-7fff-4b49-a3f1-8b54d4cf82ba",
   "ec0f80d3-6805-4f97-893a-9a13c43f3df4",
   "ecc50d24-e303-480d-85d7-3041c1508cfe",
   "ee0f35b6-22ee-4fd9-b734-fc8e99426563",
@@ -40902,6 +40957,7 @@
   "8492192",
   "8496526",
   "8496676",
+  "8496719",
   "8499826",
   "8501617"
  ],
@@ -44798,6 +44854,7 @@
   "8475675",
   "8476404",
   "8476413",
+  "8476915",
   "8477099",
   "8477118",
   "8477126",
@@ -45726,6 +45783,7 @@
   "/job/California---San-Francisco/Signature-Success--Sales-Executive_JR365125-1",
   "/job/California---San-Francisco/Slack-AI-Solution-Strategist_JR367656-1",
   "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR283068",
+  "/job/California---San-Francisco/Small--Medium-and-Growth-Business---Account-Executive---San-Francisco_JR364157",
   "/job/California---San-Francisco/Software-Engineer-II---Slack-Developer-Workspaces_JR366007-1",
   "/job/California---San-Francisco/Software-Engineering---Principal_JR366778",
   "/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR355250-1",
@@ -45777,6 +45835,7 @@
   "/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
   "/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--Missionforce_JR369152-1",
   "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622-1",
+  "/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-2",
   "/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
   "/job/California---San-Francisco/Summer-2027-Internship---Content-Design_JR363232-1",
   "/job/California---San-Francisco/Technical-Architect--Pre-Sales----All-Levels_JR321042",
@@ -46805,6 +46864,7 @@
   "/job/Texas---Austin/Digital-Success-Analytics-Engineer_JR362928-1",
   "/job/Texas---Austin/Enterprise-Account-Executive_JR367488",
   "/job/Texas---Austin/Operations-Senior-Manager-FY27-Q2_JR348161",
+  "/job/Texas---Austin/Strategic-Account-Executive_JR367484-1",
   "/job/Texas---Austin/VP--Global-Compensation_JR360300",
   "/job/Texas---Dallas/Customer-Success-Manager--Senior-Manager---Core-Clouds_JR366806",
   "/job/Texas---Dallas/Director--Talent-Attraction_JR362987",
@@ -47958,7 +48018,8 @@
   "4764248005",
   "4764342005",
   "4764483005",
-  "4765385005"
+  "4765385005",
+  "4766564005"
  ],
  "ServiceNow": [
   "744000145702469",
@@ -48936,6 +48997,7 @@
   "36626c35-afdd-4618-b116-ae983abd3c10",
   "37033502-bd37-4f77-a92e-9b7934998857",
   "3744bda5-c74a-4fa0-abb2-73da7fcfef09",
+  "37486eb0-a34a-4778-a8b4-5290c1c29675",
   "3774369e-51b7-4ef8-86e7-1d20edd3e40d",
   "37ad5524-1716-4b54-8c3a-a81429592a91",
   "37e1160c-6cc2-4aa3-91f1-a366ebb3b828",
@@ -49205,6 +49267,7 @@
   "8e7a3ceb-4cdd-4d7e-b958-6d8e11bd393e",
   "8e88251e-e77e-428e-bccf-dc1ccadc22ef",
   "8eb32064-6884-441f-a573-ea482d4c0e81",
+  "8eb38b99-b01d-48df-9b74-e550619bd5d5",
   "8ed11270-814d-415a-b4c4-572e07b2f2c9",
   "8fab4433-4a3f-4a14-8dfe-d497702c4be4",
   "9003f845-850a-4786-a422-ec9632fe0141",
@@ -49294,6 +49357,7 @@
   "a86e6240-0a4c-45e0-bf0a-435bec348bca",
   "a8b89b7f-4d2d-49ec-8e5c-6a8577fb8ae2",
   "a8bca38c-2c6a-4d83-90a3-34d06124d04a",
+  "a8d42eba-34cf-4188-a5fb-0d73ea1df2cf",
   "a90e05b3-6f6a-42af-aa3b-32269b176b00",
   "a9a18bcd-638b-41f1-bd6c-be1c3be15aca",
   "a9af9385-2620-4551-94f7-95d7a6f20356",
@@ -49518,6 +49582,7 @@
   "ed704306-6585-4a76-ba8c-d23565ae6b9c",
   "edb1a553-a554-4eac-9938-f4ec96d0f3f0",
   "edbc6f39-b5db-496e-8b01-debd7893d174",
+  "ee20dfe7-8ef1-4a5b-81fc-61c1d0cc8cce",
   "ee88e395-1dc9-49a2-80c3-d1726ddfcd09",
   "ef4a5f8b-76c5-4b98-a52a-6e65aef426ba",
   "ef881134-59a9-42f4-ba77-f5e7a9ddaf89",
@@ -49754,7 +49819,8 @@
   "8237964003",
   "8240705003",
   "8240709003",
-  "8240800003"
+  "8240800003",
+  "8241700003"
  ],
  "SpaceX": [
   "8339587002",
@@ -54974,6 +55040,7 @@
   "8984309002",
   "8984316002",
   "8984318002",
+  "8984332002",
   "8984555002",
   "8984557002",
   "8984559002",
@@ -55270,6 +55337,8 @@
   "8995309002",
   "8995418002",
   "8995426002",
+  "8995428002",
+  "8995433002",
   "8995496002",
   "8995803002",
   "8995835002",
@@ -55279,8 +55348,13 @@
   "8996132002",
   "8996267002",
   "8996299002",
+  "8996330002",
+  "8996332002",
   "8996335002",
-  "8996337002"
+  "8996337002",
+  "8996366002",
+  "8997366002",
+  "8997546002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -56505,6 +56579,7 @@
   "8299651",
   "8300616",
   "8301253",
+  "8301256",
   "8301260",
   "8301264",
   "8301379",
@@ -56911,6 +56986,7 @@
   "8496836",
   "8498667",
   "8498670",
+  "8498676",
   "8499408",
   "8499999",
   "8501360",
@@ -58749,7 +58825,9 @@
   "8506644",
   "8506657",
   "8506659",
-  "8506668"
+  "8506668",
+  "8509524",
+  "8509668"
  ],
  "Twilio": [
   "6372770",
@@ -59114,10 +59192,13 @@
   "8494645",
   "8494647",
   "8494651",
+  "8494658",
   "8494787",
+  "8495226",
   "8499302",
   "8501531",
-  "8507111"
+  "8507111",
+  "8508409"
  ],
  "US Bank": [
   "4945093007"
@@ -61780,6 +61861,7 @@
   "5318982007",
   "5319126007",
   "5320736007",
+  "5320738007",
   "5320740007",
   "5321138007",
   "5321142007",
@@ -61815,7 +61897,9 @@
   "5327792007",
   "5328936007",
   "5329200007",
-  "5330420007"
+  "5330420007",
+  "5331427007",
+  "5331429007"
  ],
  "_first_seen": {
   "3M": {
