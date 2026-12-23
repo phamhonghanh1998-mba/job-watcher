@@ -908,6 +908,7 @@
   "8234753003",
   "8234910003",
   "8235893003",
+  "8236615003",
   "8237191003",
   "8237469003",
   "8238129003"
@@ -6785,7 +6786,10 @@
   "5335227007",
   "5335244007",
   "5335247007",
-  "5335796007"
+  "5335796007",
+  "5336116007",
+  "5336139007",
+  "5336183007"
  ],
  "Anthropic": [
   "4017331008",
@@ -8091,7 +8095,9 @@
   "5518016008",
   "5518018008",
   "5518026008",
-  "5518785008"
+  "5518785008",
+  "5519123008",
+  "5519125008"
  ],
  "Applied Materials": [
   "00eaa332-f855-4963-886c-909ac78bce6d",
@@ -8713,6 +8719,7 @@
   "8293698",
   "8293752",
   "8303385",
+  "8304422",
   "8304535",
   "8304591",
   "8304597",
@@ -8797,7 +8804,8 @@
   "8476130",
   "8486270",
   "8486848",
-  "8496458"
+  "8496458",
+  "8512417"
  ],
  "Autodesk": [
   "/job/AMER---Canada---British-Columbia---Remote/Principal-Software-Developer---Databases_26WD99177-2",
@@ -10395,6 +10403,7 @@
   "8445109",
   "8446016",
   "8446018",
+  "8446923",
   "8446959",
   "8457753",
   "8457754",
@@ -11015,7 +11024,11 @@
   "8997326002",
   "8997957002",
   "8997961002",
-  "8998896002"
+  "8998896002",
+  "8999214002",
+  "8999222002",
+  "8999224002",
+  "8999285002"
  ],
  "Broadcom": [
   "/job/ARE-Dubai-Business-Central-Tower/Senior-Technical-Adoption-Manager_R027613",
@@ -15693,6 +15706,7 @@
   "/job/Riverwoods-IL/Salesforce-Engineer-4--Partner-Experience-Technology--Global-Payment-Network-_R1007197-1",
   "/job/Riverwoods-IL/Senior-Associate--Data-Scientist---Credit-Risk-Models-and-Data_R1006808-1",
   "/job/Riverwoods-IL/Senior-Associate-Product-Management---Encore-Processing_R247913-1",
+  "/job/Riverwoods-IL/Senior-Business-Analyst---Global-Payment-Network_R247837-2",
   "/job/Riverwoods-IL/Senior-Director--Data-Scientist---Global-Payment-Network_R1002448",
   "/job/Riverwoods-IL/Senior-Lead-Account-Executive---Global-Partner-Operations--Remote-Eligible-_R1005792-1",
   "/job/Riverwoods-IL/Senior-Manager--Data-Science---Global-Payment-Network_R1000649-2",
@@ -20041,6 +20055,7 @@
   "8964095002",
   "8965328002",
   "8966755002",
+  "8966773002",
   "8967226002",
   "8967229002",
   "8967232002",
@@ -21924,7 +21939,8 @@
   "8511307",
   "8511311",
   "8511867",
-  "8511923"
+  "8511923",
+  "8512050"
  ],
  "Dropbox": [
   "6330333",
@@ -26009,7 +26025,11 @@
   "8499055",
   "8499059",
   "8499063",
-  "8499067"
+  "8499067",
+  "8512289",
+  "8512366",
+  "8512421",
+  "8512441"
  ],
  "HP": [
   "6209842004",
@@ -26996,7 +27016,8 @@
   "8506347",
   "8506888",
   "8509099",
-  "8509125"
+  "8509125",
+  "8512382"
  ],
  "Intel": [
   "/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
@@ -33274,6 +33295,7 @@
   "8473572",
   "8473744",
   "8474102",
+  "8474124",
   "8474780",
   "8476006",
   "8476133",
@@ -34375,6 +34397,7 @@
   "/job/Shenandoah-TX/Manager---Asset-Protection---Portofino-Rack_R-875961-1",
   "/job/St-George-UT/New-Store-Opening---Manager---Asset-Protection---The-Paseo-at-St-George-Rack_R-896937",
   "/job/Tacoma-WA/Manager---Asset-Protection---Tacoma-Mall_R-886387-1",
+  "/job/Tacoma-WA/Manager---Asset-Protection---Tacoma-Rack_R-904716",
   "/job/Tampa-FL/Administrative-Assistant-Top-Seller---International-Plaza_R-886712",
   "/job/Tampa-FL/Alterations---Tailor-Shop---Tailor---International-Plaza_R-899667",
   "/job/Tampa-FL/Asset-Protection---Agent---International-Plaza_R-885956",
@@ -34395,6 +34418,7 @@
   "/job/Tampa-FL/Dishwasher---Bazille---International-Plaza_R-878750",
   "/job/Tampa-FL/Dishwasher---Bazille---International-Plaza_R-886424",
   "/job/Tampa-FL/Dishwasher---Bazille---International-Plaza_R-899811",
+  "/job/Tampa-FL/Dishwasher---Bazille---International-Plaza_R-904807",
   "/job/Tampa-FL/Facilities-Technician-2---Electrical---HVAC---International-Plaza_R-902931",
   "/job/Tampa-FL/Line-Cook---Bazille---International-Plaza_R-897674",
   "/job/Tampa-FL/Nordstrom-Hiring-Day---Thursday--October-8--11am---5pm---International-Plaza_R-881943",
@@ -34850,6 +34874,7 @@
   "8041551",
   "8041857",
   "8045905",
+  "8050396",
   "8050798",
   "8051063",
   "8053199",
@@ -35525,6 +35550,7 @@
   "8497261",
   "8497263",
   "8498051",
+  "8498492",
   "8499496",
   "8500028",
   "8501105",
@@ -36426,6 +36452,7 @@
   "77cb72c4-04ad-448e-bc1f-836c314f13e8",
   "7809102e-e82a-4678-bf7c-221de8acc0d6",
   "780b0dfa-1068-4e94-8dc9-84b7fd1c5264",
+  "782b0e3d-7ad3-46c9-98e2-d12af7710083",
   "783704d7-5afa-45aa-899b-1d6799f73004",
   "78822bd3-039e-4eb6-8957-75bc86e6c341",
   "78981a68-a314-4bf7-a8fa-013a29e85906",
@@ -38143,6 +38170,7 @@
   "cf0c3486-3fdc-4045-aece-9459cb7d7a6d",
   "cf99602c-3f06-4443-bc8a-e03d0a67ad4c",
   "d0b3d839-a0bf-43cc-a19f-d1c2627bef1b",
+  "d11aa34e-9b71-4246-a528-bc8ee1d87f66",
   "d291c382-7252-45e5-8b47-ecec5d6be157",
   "d38e4b28-6ced-46b0-bb58-37ba49776e77",
   "d5bc2302-202f-4596-9c4d-8720d1e79064",
@@ -45096,12 +45124,14 @@
   "8436046",
   "8436120",
   "8438502",
+  "8442877",
   "8447266",
   "8447883",
   "8448776",
   "8457021",
   "8457531",
   "8457759",
+  "8458051",
   "8458185",
   "8458813",
   "8463606",
@@ -45138,6 +45168,7 @@
   "8476915",
   "8477099",
   "8477118",
+  "8477123",
   "8477126",
   "8477132",
   "8477136",
@@ -45165,9 +45196,11 @@
   "8506238",
   "8506240",
   "8506828",
+  "8507819",
   "8508137",
   "8508139",
-  "8508235"
+  "8508235",
+  "8512420"
  ],
  "Roblox": [
   "7309267",
@@ -46130,6 +46163,7 @@
   "/job/California---San-Francisco/Technical-Program-Management-Senior-Manager_JR363043",
   "/job/California---San-Francisco/Transformation-Communications-Lead_JR363268",
   "/job/California---San-Francisco/VP--AMERS-Sales-Hub-Leader_JR372486",
+  "/job/California---San-Francisco/VP--Chief-Operating-Officer--Listen-Labs_JR373823",
   "/job/California---San-Francisco/VP--Security-Engineering-for-Product-Security_JR367258",
   "/job/California---San-Francisco/VP-Product-Management--Emerging-Technology_JR365609",
   "/job/California---San-Francisco/Workplace-Research-Manager_JR366334",
@@ -46282,6 +46316,7 @@
   "/job/Georgia---Atlanta/Manager--Marketing-M-A-Strategy---Integration_JR364844",
   "/job/Georgia---Atlanta/Manager--Revenue-Recognition-Strategy_JR362479",
   "/job/Georgia---Atlanta/Partner-Marketing-Sr-Lead---A-C-Co-Marketing_JR371861",
+  "/job/Georgia---Atlanta/Product-Marketing-Senior-Manager_JR370459",
   "/job/Georgia---Atlanta/SMB-Account-Executive---Data-Foundation--MuleSoft---Informatica-_JR347076",
   "/job/Georgia---Atlanta/Senior-Analyst--Demo-Enablement-Lead---Slack_JR367806",
   "/job/Georgia---Atlanta/Senior-Analyst--Impact_JR364343",
@@ -48038,6 +48073,7 @@
   "8478589",
   "8486458",
   "8489312",
+  "8495108",
   "8498750",
   "8498772",
   "8498830",
@@ -49066,7 +49102,8 @@
   "8496668",
   "8498350",
   "8501900",
-  "8501919"
+  "8501919",
+  "8512098"
  ],
  "Snap": [
   "/job/Abingdon---141-Park-Drive/Executive-Assistant---1-year-FTC_R0047053-1",
@@ -55709,12 +55746,19 @@
   "8997940002",
   "8997943002",
   "8997981002",
+  "8998114002",
+  "8998118002",
+  "8998120002",
   "8998126002",
+  "8998129002",
   "8998133002",
   "8998143002",
   "8998150002",
   "8998987002",
-  "8999009002"
+  "8999001002",
+  "8999009002",
+  "8999364002",
+  "8999374002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -59179,6 +59223,9 @@
   "8500936",
   "8501434",
   "8501469",
+  "8501851",
+  "8501853",
+  "8501857",
   "8501886",
   "8502121",
   "8502301",
@@ -60557,6 +60604,7 @@
   "7374300",
   "7382506",
   "7387093",
+  "7409556",
   "7421737",
   "7421839",
   "7426471",
