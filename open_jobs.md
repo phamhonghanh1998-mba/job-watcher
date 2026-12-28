@@ -1,6 +1,6 @@
-# Open matching jobs (200)
+# Open matching jobs (204)
 
-Updated 2026-12-28 01:21 UTC. Sorted by **date posted (newest first)**. Switch to [sort by company](open_jobs_by_company.md).
+Updated 2026-12-28 08:50 UTC. Sorted by **date posted (newest first)**. Switch to [sort by company](open_jobs_by_company.md).
 
 *Posted* comes from the company's job board. "~ (first seen)" means the board gives no date, so it shows when the tracker first saw the job.
 
@@ -11,7 +11,7 @@ Title or job description mentions an MBA.
 | Posted | Company | Role | Location |
 |---|---|---|---|
 | 2026-12-24 | Amazon | [Senior University Recruiter, MBA Programs, Amazon University Talent Acquisition](https://www.amazon.jobs/en/jobs/10636535/senior-university-recruiter-mba-programs-amazon-university-talent-acquisition) | Seattle, Washington, USA |
-| 2026-12-19 | Capital One | [Sr. Associate - Students & Grads - Early Internship Program Manager](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) | 2 Locations |
+| 2026-12-18 | Capital One | [Sr. Associate - Students & Grads - Early Internship Program Manager](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/McLean-VA/Sr-Associate---Students---Grads---Early-Internship-Program-Manager_R1008043-1) | 2 Locations |
 | 2026-12-16 | Amazon | [2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)](https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd) | Seattle, Washington, USA |
 | 2026-12-01 | Robinhood | [Finance and Strategy Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) | Menlo Park, CA; New York, NY |
 | 2026-11-24 | Snowflake | [Product Management Intern (Summer 2027)](https://jobs.ashbyhq.com/snowflake/322b82f6-4b18-4f86-ae34-007f55c4bdbf) | US-CA-Menlo Park |
@@ -67,12 +67,12 @@ Description says master's/graduate students in accounting, finance, economics or
 | 2026-09-15 | Ramp | [Applied Scientist Intern](https://jobs.ashbyhq.com/ramp/b39ceb08-a0a7-4f8b-a760-2fb88e209956) | New York, NY (HQ) |
 | 2026-09-14 | Robinhood | [Crypto Partnership Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710) | New York, NY |
 | 2026-09-14 | Robinhood | [People Partner Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614) | New York, NY |
-| 2026-09-11 | Lyft | [Data Science Intern, Algorithms (Summer 2027 - SF/NYC)](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | San Francisco, CA |
 | 2026-09-11 | Lyft | [Data Science Intern, Algorithms (Summer 2027 - SF/NYC)](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | New York, NY |
+| 2026-09-11 | Lyft | [Data Science Intern, Algorithms (Summer 2027 - SF/NYC)](https://app.careerpuck.com/job-board/lyft/job/8767723002?gh_jid=8767723002) | San Francisco, CA |
 | 2026-09-08 | Coinbase | [Sales Intern](https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551) | Hybrid - New York, NY |
 | 2023-08-17 | Databricks | [Data Science Intern (2027 Start)](https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002) | Mountain View, California; San Francisco, California |
 
-## Other internships (146)
+## Other internships (150)
 
 No MBA or relevant master's mentioned. Mostly undergrad roles; no phone alerts for these.
 
@@ -80,9 +80,10 @@ No MBA or relevant master's mentioned. Mostly undergrad roles; no phone alerts f
 |---|---|---|---|
 | 2026-12-22 | MongoDB | [2027 - Sales Intern, US](https://www.mongodb.com/careers/job/?gh_jid=8446166) | Austin; New York City |
 | 2026-12-21 | Airbnb | [Legal Intern, Policy](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) | United States |
-| 2026-12-18 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | Hybrid |
 | 2026-12-18 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) | Hybrid |
+| 2026-12-18 | Cloudflare | [Intern Program Manager (12 month contract)](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | Hybrid |
 | 2026-12-17 | Roblox | [[2027] Analytics Data Product Intern](https://careers.roblox.com/jobs/8347779?gh_jid=8347779) | San Mateo, CA, United States |
+| 2026-12-16 | Intel | [Facilities Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/Facilities-Technician-Intern_JR0289975) | US, Arizona, Phoenix |
 | 2026-12-16 | Anduril | [2027 Product Sourcing Engineer Intern](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) | Bellevue, Washington, United States; Costa Mesa, California, United States |
 | 2026-12-16 | Amazon | [NLP Engineer Intern - Summer 2027, Artificial General Intelligence](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) | Boston, Massachusetts, USA |
 | 2026-12-15 | Anduril | [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | Honolulu, Hawaii, United States |
@@ -110,6 +111,7 @@ No MBA or relevant master's mentioned. Mostly undergrad roles; no phone alerts f
 | 2026-12-04 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) | San Francisco, California, USA |
 | 2026-12-04 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) | San Francisco, California, USA |
 | 2026-12-04 | Amazon | [Software Engineering Intern](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) | San Francisco, California, USA |
+| 2026-12-03 | Intel | [SOC Design Verification Intern (2026 intern)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-California-Santa-Clara/SOC-Design-Verification-Intern--2026-intern-_JR0287640) | US, California, Santa Clara |
 | 2026-12-01 | Robinhood | [Corporate and Commercial Legal Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) | Washington, DC |
 | 2026-12-01 | Robinhood | [Corporate Systems Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) | Menlo Park, CA |
 | 2026-12-01 | Robinhood | [Crypto Compliance Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) | New York, NY |
@@ -127,6 +129,8 @@ No MBA or relevant master's mentioned. Mostly undergrad roles; no phone alerts f
 | 2026-12-01 | Airbnb | [Legal Intern, Tax](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) | United States |
 | 2026-11-30 | Snowflake | [Sales Development Representative Intern (Summer 2027, Atlanta)](https://jobs.ashbyhq.com/snowflake/5aabf6e6-22e2-43c3-89f7-b3202e2d655b) | US-GA-Atlanta |
 | 2026-11-30 | Anduril | [2027 Business Systems Engineer Intern - AES](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) | Costa Mesa, California, United States |
+| 2026-11-28 (30+ days) | Intel | [Facilities Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Facilities-Technician-Intern_JR0286923) | US, New Mexico, Albuquerque |
+| 2026-11-28 (30+ days) | Intel | [Facilities Water Treatment Technician Intern](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-New-Mexico-Albuquerque/Facilities-Water-Treatment-Technician-Intern_JR0287403) | US, New Mexico, Albuquerque |
 | 2026-11-25 | Coinbase | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Hybrid - New York, NY |
 | 2026-11-25 | Amazon | [Area Manager Intern - Summer 2027 (Colorado), University Recruiting ](https://www.amazon.jobs/en/jobs/10614085/area-manager-intern-summer-2027-colorado-university-recruiting) | Loveland, Colorado, USA |
 | 2026-11-23 | Amazon | [Human Resources Partner Intern, (Nationwide) - Summer 2027](https://www.amazon.jobs/en/jobs/10612193/human-resources-partner-intern-nationwide-summer-2027) | Austin, Texas, USA |
