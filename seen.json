@@ -6811,7 +6811,26 @@
   "5338523007",
   "5338525007",
   "5338816007",
-  "5338817007"
+  "5338817007",
+  "5338823007",
+  "5338833007",
+  "5338835007",
+  "5338841007",
+  "5338842007",
+  "5338845007",
+  "5338848007",
+  "5338858007",
+  "5338866007",
+  "5338867007",
+  "5338870007",
+  "5338885007",
+  "5338886007",
+  "5338887007",
+  "5338890007",
+  "5338895007",
+  "5338897007",
+  "5338907007",
+  "5338915007"
  ],
  "Anthropic": [
   "4017331008",
@@ -10515,7 +10534,8 @@
   "8510390",
   "8510986",
   "8511221",
-  "8512529"
+  "8512529",
+  "8512848"
  ],
  "Brex": [
   "7704415002",
@@ -14326,6 +14346,7 @@
   "/job/McLean-VA/Director--Internal-Communications---Technology_R1007860-1",
   "/job/McLean-VA/Director--International-Strategy---Enablement---Global-Payment-Network-Risk---Advisory_R1003747-1",
   "/job/McLean-VA/Director--Machine-Learning-Engineer_R1003116-1",
+  "/job/McLean-VA/Director--Privacy-Compliance_R1005626-1",
   "/job/McLean-VA/Director--Privacy-Compliance_R249553-1",
   "/job/McLean-VA/Director--Product-Development--AI-Enablement_R1003122-1",
   "/job/McLean-VA/Director--Product-Development--AI-Enablement_R1005361-1",
@@ -17402,7 +17423,8 @@
   "8510106",
   "8510561",
   "8510984",
-  "8511152"
+  "8511152",
+  "8518255"
  ],
  "Coca-Cola": [
   "/job/Argentina---Buenos-Aires/CPS-AR-Management-system-analyst_R-147863-1",
@@ -22050,7 +22072,8 @@
   "8511867",
   "8511923",
   "8512050",
-  "8512872"
+  "8512872",
+  "8517869"
  ],
  "Dropbox": [
   "6330333",
@@ -27916,7 +27939,8 @@
   "8996621002",
   "8996624002",
   "8996924002",
-  "8996937002"
+  "8996937002",
+  "9001162002"
  ],
  "Mastercard": [
   "/job/1-Toronto-Street/Manager--Legal-Compliance_R-295607",
@@ -34161,6 +34185,7 @@
   "/job/US-CA-Santa-Clara/PhD-Software-Engineering-Intern--Decision-Intelligence---Fall-2026_JR2017522",
   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1",
   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962",
+  "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334",
   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639",
   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905",
@@ -34560,6 +34585,7 @@
   "/job/San-Jose-CA/Manager---Asset-Protection---Oakridge-Rack_R-885506",
   "/job/San-Luis-Obispo-CA/Manager---Asset-Protection---Slo-Promenade-Rack_R-880563-1",
   "/job/San-Mateo-CA/Manager---Asset-Protection---Bridgepointe-Shop-Center-Rack_R-876834",
+  "/job/San-Mateo-CA/Manager---Asset-Protection---Bridgepointe-Shop-Center-Rack_R-904821",
   "/job/Sarasota-FL/Manager---Asset-Protection---Sarasota-Pavilion-Rack_R-896554",
   "/job/Seattle-WA/Asset-Protection---Agent---Downtown-Seattle_R-901921",
   "/job/Seattle-WA/Associate-Product-Developer---Women-s-Active-and-Specialized--Hybrid--Seattle--WA-_R-895310-1",
@@ -50456,7 +50482,8 @@
   "8241756003",
   "8243875003",
   "8243977003",
-  "8243987003"
+  "8243987003",
+  "8244022003"
  ],
  "SpaceX": [
   "8339587002",
@@ -55784,6 +55811,8 @@
   "8987661002",
   "8987671002",
   "8987673002",
+  "8987806002",
+  "8987808002",
   "8987818002",
   "8987835002",
   "8987845002",
@@ -55959,9 +55988,11 @@
   "8993250002",
   "8993254002",
   "8993317002",
+  "8993319002",
   "8993332002",
   "8993356002",
   "8993357002",
+  "8993365002",
   "8993405002",
   "8993568002",
   "8993709002",
@@ -55988,6 +56019,7 @@
   "8994649002",
   "8994662002",
   "8994666002",
+  "8994667002",
   "8994891002",
   "8995309002",
   "8995418002",
@@ -56018,16 +56050,20 @@
   "8996364002",
   "8996366002",
   "8997366002",
+  "8997439002",
   "8997532002",
   "8997546002",
   "8997577002",
   "8997665002",
   "8997753002",
   "8997777002",
+  "8997779002",
   "8997800002",
   "8997801002",
   "8997814002",
   "8997825002",
+  "8997827002",
+  "8997829002",
   "8997841002",
   "8997849002",
   "8997853002",
@@ -56070,24 +56106,38 @@
   "8998143002",
   "8998150002",
   "8998152002",
+  "8998172002",
   "8998987002",
   "8999001002",
   "8999009002",
   "8999226002",
+  "8999352002",
   "8999364002",
   "8999374002",
+  "8999431002",
   "8999433002",
   "8999746002",
   "8999749002",
   "8999754002",
   "8999756002",
+  "9000395002",
+  "9000397002",
+  "9000399002",
+  "9000402002",
   "9000721002",
   "9000784002",
   "9000788002",
   "9000803002",
   "9000804002",
   "9000849002",
-  "9000933002"
+  "9000885002",
+  "9000933002",
+  "9000974002",
+  "9001001002",
+  "9001002002",
+  "9001090002",
+  "9001131002",
+  "9001259002"
  ],
  "Spotify": [
   "01b41b49-7d43-4933-9ba7-06ebe0a2a749",
@@ -59581,7 +59631,8 @@
   "8506668",
   "8508589",
   "8509524",
-  "8509668"
+  "8509668",
+  "8518090"
  ],
  "Twilio": [
   "6372770",
@@ -61556,7 +61607,8 @@
   "8504748",
   "8508232",
   "8517664",
-  "8517668"
+  "8517668",
+  "8518007"
  ],
  "Workday": [
   "/job/Canada-QC-Montreal/Sales-Development-Representative--Reprsentant-ou-reprsentante-du-dveloppement-des-ventes-_JR-0110950",
@@ -62703,7 +62755,8 @@
   "5330774007",
   "5331427007",
   "5331429007",
-  "5333748007"
+  "5333748007",
+  "5336490007"
  ],
  "_first_seen": {
   "3M": {
@@ -64248,6 +64301,7 @@
    "/job/US-CA-Santa-Clara/Influencer-Marketing-MBA-Intern---Summer-2027_JR2030055-1": "2026-12-16",
    "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Data-Center-GPU---Summer-2027_JR2025670-1": "2026-10-13",
    "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2026962": "2026-10-21",
+   "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420": "2026-12-29",
    "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334": "2026-12-16",
    "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--GenAI-Data-Strategy---Summer-2027_JR2029639": "2026-11-24",
    "/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Laptop---Summer-2027_JR2025905": "2026-10-15",
