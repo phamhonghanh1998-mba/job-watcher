@@ -1,6 +1,6 @@
 # Open matching jobs (183)
 
-Updated 2027-01-02 00:29 UTC. Sorted by **company name**. Switch to [sort by date posted](open_jobs.md).
+Updated 2027-01-02 07:04 UTC. Sorted by **company name**. Switch to [sort by date posted](open_jobs.md).
 
 *Posted* comes from the company's job board. "~ (first seen)" means the board gives no date, so it shows when the tracker first saw the job.
 
